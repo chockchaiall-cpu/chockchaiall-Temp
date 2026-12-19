@@ -139,6 +139,51 @@ input{font-family:var(--mono)}
 ol{margin:0;padding-left:20px;font-size:14px;line-height:1.7;color:#26364D}
 code{font-family:var(--mono);color:var(--blue2);font-size:13px}
 .install{display:none}.install.show{display:inline-flex}
+.btn.n8n{background:#FDF1F4;border-color:#F3B6C6;color:#9F1239}
+.btn.n8n:hover{border-color:#E11D48}
+.btn[disabled]{opacity:.6;cursor:wait}
+.toast{position:fixed;right:20px;bottom:20px;max-width:420px;padding:14px 16px;border-radius:10px;background:#0F1B2D;color:#fff;font-size:14px;line-height:1.5;box-shadow:0 8px 24px rgba(15,27,45,.25);display:none;z-index:50}
+.aiov{position:fixed;inset:0;background:rgba(15,27,45,.55);display:none;z-index:60;padding:16px}
+.aiov.show{display:flex;align-items:center;justify-content:center}
+.aibox{background:#fff;border-radius:12px;width:min(900px,100%);max-height:100%;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.aihead{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.aihead b{font-family:var(--head);font-size:17px}.aihead span{flex:1;color:var(--muted);font-size:13px;min-width:120px}
+.aiwait{display:flex;gap:14px;align-items:center;padding:28px 20px}
+.aiwait b{display:block;font-size:16px}.aiwait small{color:var(--muted);font-size:13px;line-height:1.5}
+.aiwait.bad b{color:var(--bad)}.aiwait.bad .spin{display:none}
+.spin{width:34px;height:34px;flex:none;border-radius:50%;border:4px solid #F3B6C6;border-top-color:#9F1239;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.aiprev{overflow:auto;background:#E9EDF3;padding:16px;display:none}
+.aiprev.show{display:block}
+#aiScale{transform-origin:top left}
+#aiScale .rp{margin:0 0 16px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+#rpWork{position:fixed;left:-12000px;top:0}
+/* ---- แบบฟอร์มรายงาน A4 (794 x 1123 px) ---- */
+.rp{width:794px;height:1122px;background:#fff;color:#111827;padding:44px 52px 38px;position:relative;font-family:'IBM Plex Sans Thai',sans-serif;font-size:12.5px;line-height:1.55;overflow:hidden}
+.rp .rb{height:1000px;overflow:hidden}
+.rp .ft{position:absolute;left:52px;right:52px;bottom:26px;display:flex;justify-content:space-between;font-size:10.5px;color:#6B7280;border-top:1px solid #D1D5DB;padding-top:6px}
+.rp .hd{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #0F1B2D;padding-bottom:10px;margin-bottom:14px}
+.rp .hd .co{font-size:12px;color:#374151}.rp .hd h1{font-family:'Chakra Petch',sans-serif;font-size:21px;line-height:1.3;margin:2px 0 0;font-weight:700}
+.rp .hd .sub{font-size:12px;color:#4B5563}
+.rp .doc{border:1px solid #9CA3AF;font-size:11px;min-width:190px}.rp .doc div{display:flex;justify-content:space-between;gap:10px;padding:3px 8px;border-bottom:1px solid #E5E7EB}.rp .doc div:last-child{border-bottom:0}
+.rp h2{font-family:'Chakra Petch',sans-serif;font-size:14.5px;margin:12px 0 6px;padding:3px 10px;background:#EEF2F8;border-left:4px solid #1D5FB0}
+.rp table{width:100%;border-collapse:collapse;font-size:12px}.rp td,.rp th{border:1px solid #CBD5E1;padding:4px 8px;text-align:left;vertical-align:top}
+.rp th{background:#F3F4F6;font-weight:600}.rp td.n{text-align:right;font-family:'IBM Plex Mono',monospace;white-space:nowrap}
+.rp .grade{display:flex;overflow:hidden;gap:14px;align-items:stretch;border:1px solid #CBD5E1;border-radius:8px;padding:10px 12px;margin:6px 0}
+.rp .score{min-width:120px;text-align:center;border-radius:6px;padding:6px 8px;color:#fff}
+.rp .score b{display:block;font-size:30px;line-height:1.1;font-family:'IBM Plex Mono',monospace}.rp .score span{font-size:13px;font-weight:600}
+.rp .g-good{background:#15803D}.rp .g-mid{background:#B45309}.rp .g-bad{background:#B42318}.rp .g-na{background:#6B7280}
+.rp ul{margin:2px 0 4px;padding-left:20px}.rp li{margin:2px 0}
+.rp .note{font-size:11px;color:#4B5563;border:1px dashed #9CA3AF;padding:6px 10px;border-radius:6px;margin-top:8px}
+.rp .sig{display:flex;gap:24px;margin-top:26px}.rp .sig div{flex:1;text-align:center;font-size:12px}.rp .sig i{display:block;border-bottom:1px dotted #111;height:34px;margin-bottom:4px}
+.rp .lg{display:flex;gap:16px;font-size:11px;color:#4B5563;margin:2px 0 0}.rp .lg span:before{content:'';display:inline-block;width:18px;height:3px;margin-right:5px;vertical-align:middle;background:currentColor}
+.badge{display:none;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:#C0362C;color:#fff;font-size:12px;line-height:20px;text-align:center;font-weight:600}
+.badge.show{display:inline-block}
+.rk{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid}
+.rk.good{color:var(--ok);background:var(--okbg);border-color:var(--okline)}.rk.mid{color:var(--warn);background:var(--warnbg);border-color:var(--warnline)}
+.rk.bad{color:var(--bad);background:var(--badbg);border-color:var(--badline)}.rk.na{color:var(--muted);background:var(--soft);border-color:var(--line)}
+#rptList td{vertical-align:middle}#rptList .btn{height:36px;white-space:nowrap}
+.toast.show{display:block}.toast.ok{background:#146C36}.toast.bad{background:#B42318}
 .netbar{display:none;padding:8px 24px;background:var(--warnbg);border-bottom:1px solid var(--warnline);color:var(--warn);font-size:14px}
 .netbar.show{display:block}
 .stale{display:none;align-items:center;gap:10px;padding:10px 24px;background:var(--badbg);border-bottom:1px solid var(--badline);color:var(--bad);font-size:15px;font-weight:600}
@@ -164,6 +209,14 @@ body.is-stale .pv b,body.is-stale .read b,body.is-stale .bar div{opacity:.4}
   <button class="btn" id="refreshBtn">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
     ดึงข้อมูลใหม่
+  </button>
+  <button class="btn n8n" id="n8nBtn" title="ให้ n8n ดึงข้อมูลรอบการหลอมล่าสุดจาก Google Sheets ให้ AI วิเคราะห์ แล้วออกรายงาน PDF ขนาด A4">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+    ส่งให้ AI วิเคราะห์ผล
+  </button>
+  <button class="btn" id="rptBtn" title="รายงานผลวิเคราะห์ AI ที่เก็บไว้ (ดาวน์โหลด PDF ย้อนหลัง)">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+    รายงาน AI<span class="badge" id="rptBadge"></span>
   </button>
   <button class="btn primary install" id="installBtn" title="ติดตั้งเป็นแอปบนเครื่องนี้">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -251,6 +304,18 @@ body.is-stale .pv b,body.is-stale .read b,body.is-stale .bar div{opacity:.4}
       </div>
     </section>
 
+    <!-- AI REPORTS -->
+    <section class="page" id="pg-reports">
+      <div class="pagehead">
+        <div><h2>รายงานผลวิเคราะห์ AI</h2><p>วิเคราะห์อัตโนมัติเมื่อจบรอบการหลอม และจากการกดปุ่ม · เก็บไว้ในแท็บ AI_Reports ของ Google Sheets</p></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="rptReload">โหลดรายการใหม่</button><button class="btn" data-go="main">← กลับหน้าหลัก</button></div>
+      </div>
+      <div class="msg" id="rptMsg" style="margin-bottom:12px">กำลังโหลดรายการ…</div>
+      <div class="card tablecard">
+        <table><thead><tr><th>เลขที่รายงาน</th><th>รอบการหลอม</th><th>ระยะเวลา</th><th>ผลประเมิน</th><th>คะแนน</th><th>ที่มา</th><th></th></tr></thead><tbody id="rptList"></tbody></table>
+      </div>
+    </section>
+
     <!-- GRAPH -->
     <section class="page" id="pg-graph">
       <div class="pagehead">
@@ -298,6 +363,20 @@ body.is-stale .pv b,body.is-stale .read b,body.is-stale .bar div{opacity:.4}
             <li>หลังกดบันทึก แอปจะจำลิงก์และรอบการดึงข้อมูลไว้ในเครื่องนี้ ครั้งต่อไปเปิดแอปแล้วเชื่อมต่อเองทันที</li>
           </ol>
         </div>
+        <div class="card" style="grid-column:1/-1">
+          <h3>เชื่อมต่อ n8n (ปุ่ม “ส่งให้ AI วิเคราะห์ผล”)</h3>
+          <div><label for="n8nUrl">Webhook URL ของ n8n (Production URL)</label><input id="n8nUrl" type="url" placeholder="https://xxxx.app.n8n.cloud/webhook/furnace-ai"></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn primary" id="n8nSave" style="flex:1;justify-content:center">บันทึก Webhook URL</button>
+            <button class="btn" id="n8nTest">ทดสอบวิเคราะห์</button>
+          </div>
+          <div class="msg" id="n8nMsg">ยังไม่ได้ตั้งค่า Webhook URL</div>
+          <ol>
+            <li>ใน n8n กด Import from File เลือกไฟล์ <code>n8n-furnace-ai-workflow.json</code> แล้วใส่ API Key ของ AI ในโหนด <code>AI วิเคราะห์</code></li>
+            <li>เปิด workflow ให้ Active แล้วคัดลอก <b>Production URL</b> ของโหนด Webhook (ลงท้าย <code>/webhook/furnace-ai</code>) มาวางด้านบน</li>
+            <li>กดปุ่ม <b>ส่งให้ AI วิเคราะห์ผล</b> บนแถบหัว แอปจะส่งช่วงเวลาตั้งแต่เปิดระบบครั้งล่าสุด n8n ดึงข้อมูลช่วงนั้นจาก Google Sheets ให้ AI วิเคราะห์ แล้วแอปสร้างรายงาน A4 เป็นไฟล์ PDF ให้ดาวน์โหลด (ใช้เวลาประมาณ 30–90 วินาที)</li>
+          </ol>
+        </div>
         <div class="card tablecard">
           <div class="cardhead"><h3>คอลัมน์ที่ Dashboard อ่าน</h3></div>
           <table><thead><tr><th>ชื่อคอลัมน์</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr></thead><tbody id="cols"></tbody></table>
@@ -306,6 +385,16 @@ body.is-stale .pv b,body.is-stale .read b,body.is-stale .bar div{opacity:.4}
     </section>
   </main>
 </div>
+<div class="toast" id="toast" role="status"></div>
+<div class="aiov" id="aiOv" role="dialog" aria-modal="true" aria-labelledby="aiTitle">
+  <div class="aibox">
+    <div class="aihead"><b id="aiTitle">ส่งให้ AI วิเคราะห์ผล</b><span id="aiStep"></span>
+      <button class="btn primary" id="aiPdf" disabled>ดาวน์โหลด PDF</button><button class="btn" id="aiClose">ปิด</button></div>
+    <div class="aiwait" id="aiWait"><i class="spin"></i><div><b id="aiWaitT">กำลังส่งข้อมูลให้ n8n…</b><small id="aiWaitS">n8n ดึงข้อมูลจาก Google Sheets แล้วให้ AI วิเคราะห์ ใช้เวลาประมาณ 30–90 วินาที</small></div></div>
+    <div class="aiprev" id="aiPrev"><div id="aiScale"></div></div>
+  </div>
+</div>
+<div id="rpWork" aria-hidden="true"></div>
 
 <script>
 /* ====== ตั้งค่า: ใส่ลิงก์ชีตถาวรตรงนี้ได้ (หรือใส่ผ่านหน้า "แหล่งข้อมูล") ====== */
@@ -552,10 +641,316 @@ function render() {
 }
 
 /* ---------- การทำงานของหน้า ---------- */
-function go(name) { ['main','alarm','graph','data'].forEach(function (p) { $('pg-' + p).classList.toggle('show', p === name); }); window.scrollTo(0, 0); }
+function go(name) { if (name === 'reports' && window.openReports) openReports(); ['main','alarm','graph','data','reports'].forEach(function (p) { $('pg-' + p).classList.toggle('show', p === name); }); window.scrollTo(0, 0); }
 document.querySelectorAll('[data-go]').forEach(function (b) { b.addEventListener('click', function () { go(b.getAttribute('data-go')); }); });
 $('srcBtn').addEventListener('click', function () { go('data'); });
 $('refreshBtn').addEventListener('click', load);
+
+/* ---------- n8n ---------- */
+var N8N_KEY = 'furnace-hmi.n8n';
+function n8nUrl() { try { return localStorage.getItem(N8N_KEY) || ''; } catch (e) { return ''; } }
+function toast(text, kind) {
+  var t = $('toast'); t.textContent = text; t.className = 'toast show ' + (kind || '');
+  clearTimeout(toast.timer); toast.timer = setTimeout(function () { t.className = 'toast'; }, 6000);
+}
+function n8nPayload() {
+  var rows = state.rows, r = rows[rows.length - 1];
+  var iso = function (d) { return d ? d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()) + ':' + p2(d.getSeconds()) : null; };
+  var v = function (x) { return isFinite(x) ? Math.round(x * 10) / 10 : null; };
+  var last60 = windowRows(60).map(function (x) { return x.pv; }).filter(function (x) { return isFinite(x); });
+  var age = r && r.t ? Math.round((Date.now() - r.t.getTime()) / 1000) : null;
+  return {
+    source: 'chockchaiall-Temp',
+    sentAt: iso(new Date()),
+    demo: !!state.demo,
+    latest: r ? {
+      timestamp: iso(r.t), temp_pv: v(r.pv), temp_sv: v(r.sv), deviation: v(r.pv - r.sv), outside_temp: v(r.out),
+      inv_freq: v(r.f), inv_current: v(r.a), control_out: v(r.co),
+      motor_status: r.motor || null, inv_status: r.inv || null, power_control: r.power || null, burner_stage: r.stage || null,
+      blower: r.blower || null, spark: r.spark || null, e_stop: r.estop || null, alarm_code: r.code || null, alarm_text: r.text || null
+    } : null,
+    status: { phase: $('phase').textContent, data_age_sec: age, stale: age !== null && age > STALE_SEC },
+    summary_60min: last60.length ? {
+      samples: last60.length, pv_min: v(Math.min.apply(null, last60)), pv_max: v(Math.max.apply(null, last60)),
+      pv_avg: v(last60.reduce(function (a, b) { return a + b; }, 0) / last60.length)
+    } : null,
+    recent_alarms: alarmEvents().slice(0, 5).map(function (e) { return { time: iso(e.t), code: e.code, text: e.text || alarmInfo(e.code)[1] }; })
+  };
+}
+/* ---------- ส่งให้ AI วิเคราะห์ผล → รายงาน A4 (PDF) ---------- */
+var AI_KEY = 'furnace-hmi.n8n-ai';
+var H2P_SRC = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+var aiState = { busy: false, report: null, file: '' };
+function aiUrl() { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } }
+function isoT(d) { return d ? d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()) + ':' + p2(d.getSeconds()) : null; }
+/* หาเวลาเริ่มรอบการหลอมล่าสุด: ย้อนจากแถวล่าสุดจนเจอช่วงข้อมูลขาดเกิน 10 นาที หรือ Power ปิด */
+function runRange() {
+  var rows = state.rows.filter(function (r) { return r.t; }), n = rows.length;
+  if (!n) return null;
+  var end = n - 1;
+  while (end > 0 && !isOn(rows[end].power) && rows.some(function (r) { return isOn(r.power); })) end--;
+  var i = end;
+  while (i > 0) {
+    var gap = rows[i].t - rows[i - 1].t;
+    if (gap > 10 * 60000 || (!isOn(rows[i - 1].power) && isOn(rows[i].power))) break;
+    i--;
+  }
+  return { from: rows[i].t, to: new Date(rows[n - 1].t.getTime() + 60000) };
+}
+function loadH2p() {
+  if (window.html2pdf) return Promise.resolve();
+  return new Promise(function (ok, bad) {
+    var s = document.createElement('script'); s.src = H2P_SRC;
+    s.onload = function () { ok(); }; s.onerror = function () { bad(new Error('โหลดตัวสร้าง PDF ไม่ได้ (ตรวจอินเทอร์เน็ต)')); };
+    document.head.appendChild(s);
+  });
+}
+function aiShow(step) { $('aiOv').classList.add('show'); if (step != null) $('aiStep').textContent = step; }
+function aiWait(title, sub, bad) { var w = $('aiWait'); w.style.display = 'flex'; w.className = 'aiwait' + (bad ? ' bad' : ''); $('aiWaitT').textContent = title; $('aiWaitS').textContent = sub || ''; }
+$('aiClose').addEventListener('click', function () { $('aiOv').classList.remove('show'); });
+
+function sendAI() {
+  var url = aiUrl(), btn = $('n8nBtn');
+  if (!/^https?:\/\/.+/.test(url)) { go('data'); $('n8nMsg').className = 'msg bad'; $('n8nMsg').textContent = 'ใส่ Webhook URL ของ n8n (workflow ส่งให้ AI วิเคราะห์ผล) แล้วกดบันทึกก่อน'; $('n8nUrl').focus(); return; }
+  if (aiState.busy) { aiShow(); return; }
+  var rg = runRange();
+  var body = { source: 'chockchaiall-Temp', sentAt: isoT(new Date()), from: rg ? isoT(rg.from) : null, to: rg ? isoT(rg.to) : null };
+  aiState.busy = true; btn.disabled = true; $('aiPdf').disabled = true;
+  $('aiPrev').classList.remove('show'); $('aiScale').innerHTML = '';
+  aiShow(rg ? 'รอบการหลอม ' + stamp(rg.from) + ' – ' + stamp(rg.to) : 'ช่วง 8 ชั่วโมงล่าสุด');
+  aiWait('กำลังส่งให้ AI วิเคราะห์ผล…', 'n8n ดึงข้อมูลรอบการหลอมจาก Google Sheets แล้วให้ AI วิเคราะห์ ใช้เวลาประมาณ 30–90 วินาที อย่าปิดหน้านี้');
+  var ctl = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { if (ctl) ctl.abort(); }, 180000);
+  var finish = function () { clearTimeout(tm); aiState.busy = false; btn.disabled = false; };
+  loadH2p().catch(function () {}); // โหลดตัวสร้าง PDF ไว้ระหว่างรอ
+  fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
+    .then(function (res) { return res.text().then(function (t) { return { ok: res.ok, status: res.status, text: t }; }); })
+    .then(function (r) {
+      if (!r.ok) throw new Error('n8n ตอบกลับ HTTP ' + r.status + (r.status === 404 ? ' (workflow ยังไม่ Active หรือ URL ผิด)' : ''));
+      var d; try { d = JSON.parse(r.text); } catch (e) { throw new Error('n8n ไม่ได้ส่งผลวิเคราะห์กลับมา ตรวจว่าใช้ workflow “ส่งให้ AI วิเคราะห์ผล”'); }
+      if (Array.isArray(d)) d = d[0] || {};
+      if (!d.report || !d.report.stats) throw new Error(d.message || 'ผลตอบกลับไม่มีข้อมูลรายงาน');
+      if (d.report.stats.empty) throw new Error(d.message || 'ไม่มีข้อมูลในช่วงเวลาที่เลือก');
+      finish();
+      aiState.report = d.report;
+      $('aiWait').style.display = 'none';
+      buildReport(d.report, d.status !== 'ok' ? d.message : '');
+      toast(d.status === 'ok' ? 'AI วิเคราะห์เสร็จแล้ว กำลังสร้างไฟล์ PDF' : d.message, d.status === 'ok' ? 'ok' : 'bad');
+      $('n8nMsg').className = 'msg ' + (d.status === 'ok' ? 'ok' : 'bad'); $('n8nMsg').textContent = (d.status === 'ok' ? 'วิเคราะห์สำเร็จ ' : '') + d.message;
+      setTimeout(function () { loadReports(false); }, 3000);
+      return makePdf(true);
+    })
+    .catch(function (err) {
+      finish();
+      var m = err.name === 'AbortError' ? 'รอผลเกิน 3 นาที ตรวจผลใน n8n › Executions' :
+        (/Failed to fetch|NetworkError|Load failed/i.test(err.message) ? 'ติดต่อ n8n ไม่ได้ หรือ n8n ไม่อนุญาตให้แอปอ่านผล (ตั้ง Allowed Origins (CORS) = * ในโหนด Webhook) · ตรวจอินเทอร์เน็ตและ URL' : err.message);
+      aiWait('วิเคราะห์ไม่สำเร็จ', m, true);
+      $('n8nMsg').className = 'msg bad'; $('n8nMsg').textContent = 'วิเคราะห์ไม่สำเร็จ: ' + m;
+    });
+}
+
+/* ----- สร้างหน้ารายงาน ----- */
+/* แทรกจุดตัดคำ (zero-width space) ระหว่างคำภาษาไทย ให้ตัวสร้าง PDF ตัดบรรทัดได้ถูกตำแหน่ง ไม่ซ้อนทับกัน */
+var thSeg = (window.Intl && Intl.Segmenter) ? new Intl.Segmenter('th', { granularity: 'word' }) : null;
+function thaiBreaks(root) {
+  if (!thSeg) return;
+  var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
+  while ((n = w.nextNode())) if (/[\u0E00-\u0E7F]{2,}/.test(n.nodeValue)) list.push(n);
+  list.forEach(function (t) { var out = ''; for (var it = thSeg.segment(t.nodeValue)[Symbol.iterator](), x = it.next(); !x.done; x = it.next()) out += x.value.segment + (/[\u0E00-\u0E7F]$/.test(x.value.segment) ? '\u200B' : ''); t.nodeValue = out; });
+}
+function rv(v, d, u) { return v == null || v === '' || !isFinite(v) ? '—' : Number(v).toFixed(d == null ? 1 : d) + (u || ''); }
+function list(a) { a = (a || []).filter(function (x) { return x && String(x).trim(); }); return a.length ? '<ul>' + a.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '<p style="margin:2px 0;color:#6B7280">— ไม่มี —</p>'; }
+function thTime(s) { var d = parseTime(s); return d ? p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + (d.getFullYear() + 543) + ' ' + hhmm(d) + ' น.' : (s || '—'); }
+function reportChart(series, st) {
+  var W = 690, H = 230, L = 44, R = 10, T = 10, B = 26, pw = W - L - R, ph = H - T - B;
+  var pts = (series || []).map(function (p) { return { t: parseTime(p.t), pv: +p.pv, sv: p.sv == null || p.sv === '' ? NaN : +p.sv }; }).filter(function (p) { return p.t && isFinite(p.pv); });
+  if (pts.length < 2) return '<p>ไม่มีข้อมูลกราฟ</p>';
+  var band = st.target_band_c || [], vals = [];
+  pts.forEach(function (p) { vals.push(p.pv); if (isFinite(p.sv)) vals.push(p.sv); }); band.forEach(function (b) { vals.push(+b); });
+  var lo = Math.max(0, Math.floor((Math.min.apply(null, vals) - 20) / 100) * 100), hi = Math.ceil((Math.max.apply(null, vals) + 20) / 100) * 100; if (hi <= lo) hi = lo + 100;
+  var t0 = pts[0].t.getTime(), t1 = pts[pts.length - 1].t.getTime(), sp = Math.max(1, t1 - t0);
+  var X = function (t) { return L + (t - t0) / sp * pw; }, Y = function (v) { return T + ph - (Math.min(hi, Math.max(lo, v)) - lo) / (hi - lo) * ph; };
+  var h = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:IBM Plex Sans Thai,sans-serif">';
+  if (band.length === 2) h += '<rect x="' + L + '" y="' + Y(band[1]) + '" width="' + pw + '" height="' + (Y(band[0]) - Y(band[1])) + '" fill="#DCFCE7"/>';
+  for (var i = 0; i <= 5; i++) { var v = lo + (hi - lo) * i / 5, y = Y(v); h += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" stroke="#E5E7EB"/><text x="' + (L - 6) + '" y="' + (y + 4) + '" font-size="10" text-anchor="end" fill="#6B7280">' + Math.round(v) + '</text>'; }
+  for (i = 0; i <= 6; i++) { var tt = t0 + sp * i / 6; h += '<text x="' + X(tt) + '" y="' + (H - 8) + '" font-size="10" text-anchor="middle" fill="#6B7280">' + hhmm(new Date(tt)) + '</text>'; }
+  var path = function (key) { var d = '', pen = false; pts.forEach(function (p) { if (!isFinite(p[key])) { pen = false; return; } d += (pen ? 'L' : 'M') + X(p.t.getTime()).toFixed(1) + ' ' + Y(p[key]).toFixed(1); pen = true; }); return d; };
+  if (st.overheat_c) h += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(st.overheat_c) + '" y2="' + Y(st.overheat_c) + '" stroke="#B42318" stroke-dasharray="3 3"/>';
+  h += '<path d="' + path('sv') + '" fill="none" stroke="#15803D" stroke-width="1.6" stroke-dasharray="6 4"/>';
+  h += '<path d="' + path('pv') + '" fill="none" stroke="#B45309" stroke-width="2"/>';
+  h += '<rect x="' + L + '" y="' + T + '" width="' + pw + '" height="' + ph + '" fill="none" stroke="#9CA3AF"/></svg>';
+  return h + '<div class="lg"><span style="color:#B45309">อุณหภูมิจริง (PV)</span><span style="color:#15803D">Set Point (SV)</span><span style="color:#86EFAC">ช่วงอุณหภูมิเป้าหมาย ' + esc(band.join('–')) + ' °C</span>' + (st.overheat_c ? '<span style="color:#B42318">ร้อนเกิน ' + st.overheat_c + ' °C</span>' : '') + '</div>';
+}
+function buildReport(rep, warn) {
+  var st = rep.stats || {}, ai = rep.ai || null, gen = parseTime(rep.generated_at) || new Date();
+  var docNo = rep.id || ('AI-' + gen.getFullYear() + p2(gen.getMonth() + 1) + p2(gen.getDate()) + '-' + p2(gen.getHours()) + p2(gen.getMinutes()));
+  aiState.file = 'Furnace-AI-Report_' + docNo + '.pdf';
+  var rating = ai ? String(ai.overall_rating || '') : '', cls = !ai ? 'g-na' : /ดี/.test(rating) && !/ปรับปรุง/.test(rating) ? 'g-good' : /พอ/.test(rating) ? 'g-mid' : 'g-bad';
+  var bp = st.burner_pct || {}, rs = (ai && ai.recommended_settings) || {};
+  var row2 = function (a, b, c, d) { return '<tr><th style="width:30%">' + a + '</th><td class="n" style="width:20%">' + b + '</td><th style="width:30%">' + c + '</th><td class="n" style="width:20%">' + d + '</td></tr>'; };
+  var head = '<div class="hd"><div><div class="co">บริษัท โชคชัย ออลเมทอล เซอร์วิส จำกัด</div><h1>รายงานผลการวิเคราะห์การหลอมอะลูมิเนียมด้วย AI</h1><div class="sub">ระบบแสดงผลการควบคุมอุณหภูมิเตาหลอมอัตโนมัติ (chockchaiall-Temp)</div></div>'
+    + '<div class="doc"><div><span>เลขที่รายงาน</span><b>' + docNo + '</b></div><div><span>วันที่ออกรายงาน</span><b>' + esc(thTime(rep.generated_at)) + '</b></div><div><span>แหล่งข้อมูล</span><b>Google Sheets (Log)</b></div></div></div>';
+  var blocks = [head,
+    '<h2>1. ข้อมูลรอบการหลอม</h2><table>' + row2('เริ่มรอบ (เปิดระบบ)', esc(thTime(st.start)), 'สิ้นสุดข้อมูล', esc(thTime(st.end)))
+      + row2('ระยะเวลา', rv(st.duration_min, 0, ' นาที'), 'จำนวนข้อมูลที่ใช้', (st.samples || 0) + ' แถว')
+      + row2('ชนิดโลหะ', '<span style="display:block;text-align:left;font-family:IBM Plex Sans Thai,sans-serif;white-space:normal">' + esc(rep.alloy || '—') + '</span>', 'Set Point (SV)', rv(st.set_point_c, 0, ' °C'))
+      + row2('ช่วงอุณหภูมิเป้าหมาย', esc((st.target_band_c || []).join(' – ')) + ' °C', 'เกณฑ์ร้อนเกิน', rv(st.overheat_c, 0, ' °C')) + '</table>',
+    '<h2>2. ผลการประเมินโดยรวม</h2><div class="grade"><div class="score ' + cls + '"><b>' + (ai && ai.score != null ? esc(ai.score) : '—') + '</b><span>' + esc(rating || 'ไม่มีผล AI') + '</span><div style="font-size:10px">คะแนนเต็ม 100</div></div><div style="flex:1">'
+      + (ai ? esc(ai.summary || '') : '<b style="color:#B42318;overflow-wrap:anywhere">' + esc(String(warn || 'AI วิเคราะห์ไม่สำเร็จ').replace(/<[^>]*>/g, ' ').slice(0, 300)) + '</b><br>รายงานนี้แสดงเฉพาะสถิติที่คำนวณจากข้อมูล') + '</div></div>',
+    '<h2>3. กราฟอุณหภูมิตลอดรอบการหลอม (°C)</h2>' + reportChart(rep.series, st),
+    '<h2>4. สถิติการหลอม</h2><table>'
+      + row2('อุณหภูมิเริ่มต้น', rv(st.pv_start_c, 1, ' °C'), 'อุณหภูมิล่าสุด', rv(st.pv_end_c, 1, ' °C'))
+      + row2('อุณหภูมิต่ำสุด / สูงสุด', rv(st.pv_min_c, 0) + ' / ' + rv(st.pv_max_c, 0, ' °C'), 'อุณหภูมิเฉลี่ยทั้งรอบ', rv(st.pv_avg_c, 1, ' °C'))
+      + row2('เวลาถึงช่วงเป้าหมาย', rv(st.time_to_target_min_min, 0, ' นาที'), 'เวลาถึง Set Point', rv(st.time_to_setpoint_min, 0, ' นาที'))
+      + row2('อัตราการขึ้นของอุณหภูมิ', rv(st.heatup_rate_c_per_min, 1, ' °C/นาที'), 'ช่วงรักษา: เฉลี่ย ± SD', rv(st.hold_avg_c, 1) + ' ± ' + rv(st.hold_sd_c, 1, ' °C'))
+      + row2('ช่วงรักษา: ต่ำสุด / สูงสุด', rv(st.hold_min_c, 0) + ' / ' + rv(st.hold_max_c, 0, ' °C'), 'เวลาอยู่ในช่วงเป้าหมาย', rv(st.pct_in_target_band, 1, ' %'))
+      + row2('เวลาที่ร้อนเกิน', rv(st.pct_overheat, 1, ' %'), 'เกินช่วงเป้าหมายสูงสุด', rv(st.max_overshoot_above_target_c, 1, ' °C'))
+      + row2('ไฟสูง / ไฟกลาง / จุดไฟ', rv(bp.HIGH, 0) + ' / ' + rv(bp.MID, 0) + ' / ' + rv(bp.IGNITE, 0, ' %'), 'พัดลมทำงาน', rv(st.pct_blower_on, 1, ' %'))
+      + row2('ความถี่อินเวอร์เตอร์เฉลี่ย', rv(st.inv_freq_avg_hz, 1, ' Hz'), 'กระแสมอเตอร์สูงสุด', rv(st.inv_current_max_a, 1, ' A'))
+      + row2('อุณหภูมิภายนอก เฉลี่ย / สูงสุด', rv(st.outside_avg_c, 1) + ' / ' + rv(st.outside_max_c, 1, ' °C'), 'สัญญาณเตือน', (st.alarm_count || 0) + ' ครั้ง')
+      + row2('ข้อมูลขาดช่วงเกิน 60 วินาที', (st.data_gaps_over_60s || 0) + ' ครั้ง', 'ค่ากระโดดที่ตัดทิ้ง', (st.spikes_removed || 0) + ' ค่า') + '</table>'];
+  if (ai) {
+    blocks.push('<h2>5. คุณลักษณะของการหลอมที่ดีที่พบในรอบนี้</h2>' + list(ai.good_characteristics));
+    blocks.push('<h2>6. เกณฑ์ของการหลอมที่ดีสำหรับเตานี้</h2>' + list(ai.good_melt_criteria));
+    blocks.push('<h2>7. ปัญหาและข้อสังเกต</h2>' + list(ai.issues));
+    blocks.push('<h2>8. ข้อเสนอแนะ</h2>' + list(ai.recommendations));
+    blocks.push('<h2>9. ค่าที่แนะนำสำหรับรอบถัดไป</h2><table><tr><th style="width:30%">Set Point ที่แนะนำ</th><td>' + esc(rs.set_point_c || '—') + '</td></tr><tr><th>ช่วงรักษาอุณหภูมิ</th><td>' + esc(rs.holding_band_c || '—') + '</td></tr><tr><th>หมายเหตุ</th><td>' + esc(rs.notes || '—') + '</td></tr></table>');
+    blocks.push('<h2>10. หมายเหตุคุณภาพข้อมูล</h2>' + list(ai.data_quality_notes));
+  }
+  if ((st.alarms || []).length) blocks.push('<h2>' + (ai ? '11' : '5') + '. สัญญาณเตือนในรอบนี้</h2><table><tr><th style="width:32%">เวลา</th><th style="width:18%">รหัส</th><th>รายละเอียด</th></tr>' + st.alarms.map(function (a) { return '<tr><td>' + esc(thTime(a.time)) + '</td><td>' + esc(a.code) + '</td><td>' + esc(a.text || alarmInfo(a.code)[1]) + '</td></tr>'; }).join('') + '</table>');
+  blocks.push('<div class="note">ผลวิเคราะห์จัดทำโดย AI (' + esc(rep.model || '') + ') จากข้อมูลที่บันทึกใน Google Sheets ใช้ประกอบการตัดสินใจเท่านั้น ควรให้วิศวกรหรือผู้ควบคุมเตาตรวจสอบก่อนปรับค่าการทำงานจริง</div>'
+    + '<div class="sig"><div><i></i>ผู้จัดทำ<br>วันที่ ____/____/______</div><div><i></i>ผู้ตรวจสอบ<br>วันที่ ____/____/______</div><div><i></i>ผู้อนุมัติ<br>วันที่ ____/____/______</div></div>');
+  /* จัดหน้า: ใส่ทีละส่วน ถ้าล้นหน้า A4 ขึ้นหน้าใหม่ */
+  var work = $('rpWork'); work.innerHTML = '';
+  var pages = [], cur;
+  var newPage = function () { var pg = document.createElement('div'); pg.className = 'rp'; pg.innerHTML = '<div class="rb"></div><div class="ft"><span>' + docNo + ' · chockchaiall-Temp</span><span class="pn"></span></div>'; work.appendChild(pg); pages.push(pg); cur = pg.querySelector('.rb'); };
+  newPage();
+  blocks.forEach(function (html) {
+    var el = document.createElement('div'); el.innerHTML = html; thaiBreaks(el); cur.appendChild(el);
+    if (cur.scrollHeight > cur.clientHeight + 1 && cur.children.length > 1) { cur.removeChild(el); newPage(); cur.appendChild(el); }
+  });
+  pages.forEach(function (pg, i) { pg.querySelector('.pn').textContent = 'หน้า ' + (i + 1) + '/' + pages.length; });
+  aiState.pages = pages;
+  /* แสดงตัวอย่างย่อขนาดให้พอดีหน้าจอ */
+  var prev = $('aiPrev'), sc = $('aiScale'); prev.classList.add('show');
+  var clones = pages.map(function (pg) { return pg.cloneNode(true); }); sc.innerHTML = ''; clones.forEach(function (c) { sc.appendChild(c); });
+  var k = Math.min(1, (prev.clientWidth - 32) / 794); sc.style.transform = 'scale(' + k + ')'; sc.style.height = (pages.length * 1138 * k) + 'px'; sc.style.width = '794px';
+  sc.parentNode.style.height = Math.min(window.innerHeight - 120, pages.length * 1138 * k + 32) + 'px';
+  $('aiPdf').disabled = false;
+  $('aiStep').textContent = 'รายงาน ' + pages.length + ' หน้า · ' + aiState.file;
+}
+function makePdf(auto) {
+  if (!aiState.pages || !aiState.pages.length) return Promise.resolve();
+  var btn = $('aiPdf'); btn.disabled = true; btn.textContent = 'กำลังสร้าง PDF…';
+  var opt = { margin: 0, image: { type: 'jpeg', quality: 0.95 }, html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff', letterRendering: !thSeg, scrollX: 0, scrollY: 0 }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' } };
+  var pages = aiState.pages;
+  return (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(loadH2p).then(function () {
+    var w = html2pdf().set(opt).from(pages[0]).toPdf();
+    pages.slice(1).forEach(function (pg) {
+      w = w.get('pdf').then(function (pdf) { pdf.addPage(); }).from(pg).toContainer().toCanvas().toPdf();
+    });
+    return w.save(aiState.file);
+  }).then(function () {
+    btn.disabled = false; btn.textContent = 'ดาวน์โหลด PDF อีกครั้ง';
+    toast('บันทึกไฟล์ ' + aiState.file + ' แล้ว (ดูในโฟลเดอร์ Downloads)', 'ok');
+  }).catch(function (e) {
+    btn.disabled = false; btn.textContent = 'ดาวน์โหลด PDF';
+    toast('สร้าง PDF ไม่สำเร็จ: ' + e.message, 'bad');
+  });
+}
+$('aiPdf').addEventListener('click', function () { makePdf(false); });
+$('n8nBtn').addEventListener('click', sendAI);
+$('n8nTest').addEventListener('click', sendAI);
+$('n8nSave').addEventListener('click', function () {
+  var u = $('n8nUrl').value.trim();
+  if (u && !/^https?:\/\/.+/.test(u)) { $('n8nMsg').className = 'msg bad'; $('n8nMsg').textContent = 'URL ต้องขึ้นต้นด้วย https://'; return; }
+  try { if (u) localStorage.setItem(AI_KEY, u); else localStorage.removeItem(AI_KEY); } catch (e) {}
+  $('n8nMsg').className = 'msg ok'; $('n8nMsg').textContent = u ? 'บันทึกแล้ว · กด “ทดสอบวิเคราะห์” เพื่อลอง' : 'ลบ Webhook URL แล้ว';
+});
+(function () { var u = aiUrl(); $('n8nUrl').value = u; if (u) { $('n8nMsg').className = 'msg ok'; $('n8nMsg').textContent = 'ตั้งค่าแล้ว · ' + u.replace(/^https?:\/\//, '').slice(0, 60); } })();
+
+/* ---------- รายงาน AI ที่เก็บไว้ (แท็บ AI_Reports) ---------- */
+var REPORT_TAB = 'AI_Reports', SEEN_KEY = 'furnace-hmi.rpt-seen';
+var rptState = { list: [], loaded: false, newest: null };
+function sheetId() { var m = String(CONFIG.sheetUrl || '').match(/\/spreadsheets\/d\/([\w-]+)/); return m && !/\/d\/e\//.test(CONFIG.sheetUrl) ? m[1] : null; }
+/* อ่านชีตด้วยคำสั่ง query (JSONP) คืนค่า [หัวตาราง, ...แถว] */
+function gvizQuery(id, tab, tq) {
+  return new Promise(function (resolve, reject) {
+    var cb = '__gq' + (++gvizSeq) + '_' + Date.now(), s = document.createElement('script');
+    var timer = setTimeout(function () { finish(); reject(new Error('หมดเวลารอข้อมูลจาก Google Sheets')); }, 20000);
+    function finish() { clearTimeout(timer); try { delete window[cb]; } catch (e) { window[cb] = undefined; } if (s.parentNode) s.parentNode.removeChild(s); }
+    window[cb] = function (res) {
+      finish();
+      if (!res || res.status === 'error' || !res.table) { var er = res && res.errors && res.errors[0]; reject(new Error((er && (er.detailed_message || er.message)) || 'อ่านชีตไม่ได้')); return; }
+      var cols = res.table.cols || [];
+      resolve([cols.map(function (c) { return c.label || c.id; })].concat((res.table.rows || []).map(function (r) {
+        return cols.map(function (c, i) { var cell = r.c && r.c[i]; return !cell || cell.v == null ? '' : (cell.f != null && /date|time/.test(c.type) ? String(cell.f) : String(cell.v)); }); })));
+    };
+    s.onerror = function () { finish(); reject(new Error('อ่านชีตไม่ได้ (ตรวจอินเทอร์เน็ต)')); };
+    s.src = 'https://docs.google.com/spreadsheets/d/' + id + '/gviz/tq?tqx=out:json;responseHandler:' + cb + '&headers=1&sheet=' + encodeURIComponent(tab) + '&tq=' + encodeURIComponent(tq) + '&_=' + Date.now();
+    document.head.appendChild(s);
+  });
+}
+function seenAt() { try { return localStorage.getItem(SEEN_KEY) || ''; } catch (e) { return ''; } }
+function rankCls(t) { t = String(t || ''); return /ไม่มี/.test(t) ? 'na' : /ปรับปรุง/.test(t) ? 'bad' : /พอ/.test(t) ? 'mid' : /ดี/.test(t) ? 'good' : 'na'; }
+function loadReports(announce) {
+  var id = sheetId();
+  if (!id) { $('rptMsg').className = 'msg bad'; $('rptMsg').textContent = 'ยังไม่ได้เชื่อมต่อ Google Sheets'; return Promise.resolve(); }
+  return gvizQuery(id, REPORT_TAB, 'select A,B,C,D,E,F,G,H,I order by B desc limit 300').then(function (t) {
+    /* ถ้ายังไม่มีแท็บ AI_Reports, Google จะส่งแท็บแรก (Log) มาแทน จึงต้องตรวจหัวตาราง */
+    if (String(t[0] && t[0][0]).trim().toLowerCase() !== 'report_id') throw new Error('Invalid sheet AI_Reports');
+    var prevNewest = rptState.newest;
+    rptState.list = t.slice(1).filter(function (r) { return r[0]; }).map(function (r) { return { id: r[0], gen: r[1], start: r[2], end: r[3], dur: r[4], rating: r[5], score: r[6], trigger: r[7], summary: r[8] }; });
+    rptState.loaded = true; rptState.newest = rptState.list.length ? rptState.list[0].gen : null;
+    var seen = seenAt(), n = rptState.list.filter(function (r) { return r.gen > seen; }).length;
+    if (!seen && rptState.newest) { try { localStorage.setItem(SEEN_KEY, rptState.newest); } catch (e) {} n = 0; }   // เปิดครั้งแรก ไม่นับของเก่าเป็นรายงานใหม่
+    if ($('pg-reports').classList.contains('show')) { markSeen(); n = 0; }
+    $('rptBadge').textContent = n; $('rptBadge').classList.toggle('show', n > 0);
+    if (announce && prevNewest && rptState.newest > prevNewest && rptState.list[0].trigger === 'auto') toast('AI วิเคราะห์รอบการหลอมที่จบแล้ว · ดูได้ที่ปุ่ม “รายงาน AI”', 'ok');
+    renderReports();
+  }).catch(function (e) {
+    rptState.loaded = true; rptState.list = [];
+    var none = /Invalid sheet|ไม่พบ|not found|sheet/i.test(e.message);
+    $('rptMsg').className = 'msg' + (none ? '' : ' bad');
+    $('rptMsg').textContent = none ? 'ยังไม่มีรายงาน · รายงานฉบับแรกจะถูกสร้างเมื่อจบรอบการหลอม หรือเมื่อกดปุ่ม “ส่งให้ AI วิเคราะห์ผล”' : 'โหลดรายการไม่ได้: ' + e.message;
+    $('rptList').innerHTML = '';
+  });
+}
+function markSeen() { if (rptState.newest) { try { localStorage.setItem(SEEN_KEY, rptState.newest); } catch (e) {} } $('rptBadge').classList.remove('show'); }
+function renderReports() {
+  var L = rptState.list;
+  $('rptMsg').className = 'msg ' + (L.length ? 'ok' : ''); $('rptMsg').textContent = L.length ? 'มีรายงาน ' + L.length + ' ฉบับ · กด “ดาวน์โหลด PDF” เพื่อบันทึกเป็นไฟล์ A4' : 'ยังไม่มีรายงาน';
+  $('rptList').innerHTML = L.map(function (r, i) {
+    var d1 = parseTime(r.start), d2 = parseTime(r.end), dur = parseFloat(r.dur);
+    return '<tr><td class="mono">' + esc(r.id) + '<br><small style="color:var(--muted)">' + esc(r.gen) + '</small></td>'
+      + '<td>' + esc(d1 ? stamp(d1) : r.start) + ' – ' + esc(d2 ? hhmm(d2) : r.end) + '</td>'
+      + '<td class="mono">' + (isFinite(dur) ? Math.round(dur) + ' นาที' : '—') + '</td>'
+      + '<td><span class="rk ' + rankCls(r.rating) + '" title="' + esc(r.summary) + '">' + esc(r.rating || '—') + '</span></td>'
+      + '<td class="mono">' + esc(r.score || '—') + '</td>'
+      + '<td>' + (r.trigger === 'auto' ? 'อัตโนมัติ (จบรอบ)' : 'กดปุ่มในแอป') + '</td>'
+      + '<td><button class="btn primary" data-rpt="' + i + '">ดาวน์โหลด PDF</button></td></tr>';
+  }).join('');
+}
+function openReports() { if (!rptState.loaded) loadReports(false); else { renderReports(); markSeen(); } }
+function openSaved(i) {
+  var r = rptState.list[i], id = sheetId(); if (!r || !id) return;
+  aiShow('รายงานเลขที่ ' + r.id); $('aiTitle').textContent = 'รายงานผลวิเคราะห์ AI';
+  $('aiPdf').disabled = true; $('aiPrev').classList.remove('show'); $('aiScale').innerHTML = '';
+  aiWait('กำลังโหลดรายงาน…', 'อ่านจากแท็บ AI_Reports ใน Google Sheets');
+  loadH2p().catch(function () {});
+  gvizQuery(id, REPORT_TAB, "select J where A = '" + String(r.id).replace(/'/g, '') + "'").then(function (t) {
+    var raw = t[1] && t[1][0]; if (!raw) throw new Error('ไม่พบข้อมูลรายงานนี้');
+    var rep = JSON.parse(raw); rep.id = rep.id || r.id;
+    $('aiWait').style.display = 'none';
+    aiState.report = rep; buildReport(rep, rep.ai ? '' : 'AI วิเคราะห์ไม่สำเร็จในรอบนี้');
+    return makePdf(true);
+  }).catch(function (e) { aiWait('เปิดรายงานไม่ได้', e.message, true); });
+}
+$('rptList').addEventListener('click', function (e) { var b = e.target.closest('[data-rpt]'); if (b) openSaved(+b.getAttribute('data-rpt')); });
+$('rptBtn').addEventListener('click', function () { go('reports'); });
+$('rptReload').addEventListener('click', function () { loadReports(false); });
+$('n8nBtn').addEventListener('click', function () { $('aiTitle').textContent = 'ส่งให้ AI วิเคราะห์ผล'; }, true);
+setTimeout(function () { loadReports(false); }, 2500);
+setInterval(function () { loadReports(true); }, 5 * 60000);
 document.querySelectorAll('[data-range]').forEach(function (b) { b.addEventListener('click', function () {
   state.range = +b.getAttribute('data-range');
   document.querySelectorAll('[data-range]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
