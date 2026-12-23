@@ -679,9 +679,10 @@ function n8nPayload() {
 }
 /* ---------- ส่งให้ AI วิเคราะห์ผล → รายงาน A4 (PDF) ---------- */
 var AI_KEY = 'furnace-hmi.n8n-ai';
+var N8N_AI_URL = 'https://jirasak.app.n8n.cloud/webhook/920e120c-1468-4be1-a10c-68d2cc0a186c';   /* Production URL ของ n8n (ฝังไว้ ไม่ต้องป้อนในแอป) */
 var H2P_SRC = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
 var aiState = { busy: false, report: null, file: '' };
-function aiUrl() { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } }
+function aiUrl() { try { return localStorage.getItem(AI_KEY) || N8N_AI_URL; } catch (e) { return N8N_AI_URL; } }
 function isoT(d) { return d ? d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()) + ':' + p2(d.getSeconds()) : null; }
 /* หาเวลาเริ่มรอบการหลอมล่าสุด: ย้อนจากแถวล่าสุดจนเจอช่วงข้อมูลขาดเกิน 10 นาที หรือ Power ปิด */
 function runRange() {
@@ -864,7 +865,7 @@ $('n8nSave').addEventListener('click', function () {
   var u = $('n8nUrl').value.trim();
   if (u && !/^https?:\/\/.+/.test(u)) { $('n8nMsg').className = 'msg bad'; $('n8nMsg').textContent = 'URL ต้องขึ้นต้นด้วย https://'; return; }
   try { if (u) localStorage.setItem(AI_KEY, u); else localStorage.removeItem(AI_KEY); } catch (e) {}
-  $('n8nMsg').className = 'msg ok'; $('n8nMsg').textContent = u ? 'บันทึกแล้ว · กด “ทดสอบวิเคราะห์” เพื่อลอง' : 'ลบ Webhook URL แล้ว';
+  $('n8nMsg').className = 'msg ok'; $('n8nMsg').textContent = u ? 'บันทึกแล้ว · กด “ทดสอบวิเคราะห์” เพื่อลอง' : 'กลับไปใช้ URL ที่ฝังในแอป';
 });
 (function () { var u = aiUrl(); $('n8nUrl').value = u; if (u) { $('n8nMsg').className = 'msg ok'; $('n8nMsg').textContent = 'ตั้งค่าแล้ว · ' + u.replace(/^https?:\/\//, '').slice(0, 60); } })();
 
